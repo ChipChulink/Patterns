@@ -1,0 +1,14 @@
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\PatternAbstractFact.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\PatternAbstractFact.AssemblyInfoInputs.cache
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\PatternAbstractFact.AssemblyInfo.cs
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\PatternAbstractFact.csproj.CoreCompileInputs.cache
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\bin\Debug\net8.0\PatternAbstractFact.exe
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\bin\Debug\net8.0\PatternAbstractFact.deps.json
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\bin\Debug\net8.0\PatternAbstractFact.runtimeconfig.json
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\bin\Debug\net8.0\PatternAbstractFact.dll
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\bin\Debug\net8.0\PatternAbstractFact.pdb
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\PatternAbstractFact.dll
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\refint\PatternAbstractFact.dll
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\PatternAbstractFact.pdb
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\PatternAbstractFact.genruntimeconfig.cache
+C:\Users\Happy\Documents\Docs\Patterns\PatternAbstractFact\obj\Debug\net8.0\ref\PatternAbstractFact.dll

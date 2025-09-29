@@ -1,0 +1,14 @@
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\bin\Debug\net8.0\PatternBuilder.exe
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\bin\Debug\net8.0\PatternBuilder.deps.json
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\bin\Debug\net8.0\PatternBuilder.runtimeconfig.json
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\bin\Debug\net8.0\PatternBuilder.dll
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\bin\Debug\net8.0\PatternBuilder.pdb
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\PatternBuilder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\PatternBuilder.AssemblyInfoInputs.cache
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\PatternBuilder.AssemblyInfo.cs
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\PatternBuilder.csproj.CoreCompileInputs.cache
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\PatternBuilder.dll
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\refint\PatternBuilder.dll
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\PatternBuilder.pdb
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\PatternBuilder.genruntimeconfig.cache
+C:\Users\Happy\Documents\Docs\Patterns\PatternBuilder\obj\Debug\net8.0\ref\PatternBuilder.dll

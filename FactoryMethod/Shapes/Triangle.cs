@@ -8,13 +8,17 @@ namespace FactoryMethod.Shapes
 {
     public class Triangle : Shape
     {
-        public override string name => "Triangle";
-
-        public override int cellCount => 2;
-
+        public Triangle() {
+            name = "Triangle";
+            cellCount = 1;
+        }
         public override IShape Clone()
         {
-            return new Triangle();
+            return new Triangle()
+            {
+                name = name,
+                cellCount = cellCount
+            };
         }
     }
 }

@@ -8,13 +8,18 @@ namespace FactoryMethod.Shapes
 {
     public class SuperSquare : Square
     {
-        public override string name => "SuperSquare";
-
-        public override int cellCount => 16;
+        public SuperSquare()
+        {
+            name = "SuperSquare";
+            cellCount = 16;
+        }
 
         public override IShape Clone()
         {
-            return new SuperSquare();
+            return new SuperSquare() {
+                name = this.name,
+                cellCount = this.cellCount
+            };
         }
     }
 }

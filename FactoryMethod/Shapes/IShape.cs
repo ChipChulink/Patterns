@@ -8,8 +8,8 @@ namespace FactoryMethod.Shapes
 {
     public interface IShape : ICloneable
     {
-        string name { get; }
-        int cellCount { get; }
+        string name { get; set; }
+        int cellCount { get; set; }
         public void Show();
 
         public IShape Clone();

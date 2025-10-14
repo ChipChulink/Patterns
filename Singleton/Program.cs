@@ -1,9 +1,8 @@
-﻿
-public class Program
+﻿public class Program
 {
     public static void Main(string[] args)
     {
-        Building building = Building.Instance;
+        Building building = Building.GetInstance();
 
         building.Elevator.MoveTo(3);
         building.Elevator.MoveTo(10);
@@ -14,7 +13,7 @@ public class Elevator
 {
     private static Elevator _instance;
 
-    public static Elevator Instance => _instance ??= new Elevator();
+    public static Elevator GetInstance() => _instance ??= new Elevator();
 
     public int CurrentFloor { get; private set; } = 1;
 
@@ -22,12 +21,13 @@ public class Elevator
 
     public void MoveTo(int floor)
     {
-        if (Building.Instance.Floors.ContainsKey(floor))
+        if (Building.GetInstance().Floors.ContainsKey(floor))
         {
             Console.WriteLine($"Лифт едет с {CurrentFloor} на {floor}");
-            Console.WriteLine($"Комнаты на {floor} этаже: {Building.Instance.Floors[floor].Rooms[0]}, {Building.Instance.Floors[floor].Rooms[1]}" );
+            Console.WriteLine($"Комнаты на {floor} этаже: {Building.GetInstance().Floors[floor].Rooms[0]}, {Building.GetInstance().Floors[floor].Rooms[1]}");
             CurrentFloor = floor;
-        } else
+        }
+        else
         {
             Console.WriteLine($"Этажа {floor} не существует");
         }
@@ -42,19 +42,18 @@ public struct Floor
     public Floor(int floorNumber)
     {
         FloorNumber = floorNumber;
-        Rooms = [ "Комната " + (floorNumber * 2 - 1), "Комната " + floorNumber * 2];
+        Rooms = ["Комната " + (floorNumber * 2 - 1), "Комната " + floorNumber * 2];
     }
 }
-
 
 public class Building
 {
     private static Building _instance;
 
-    public static Building Instance => _instance ??= new Building();
+    public static Building GetInstance() => _instance ??= new Building();
 
     public Dictionary<int, Floor> Floors { get; } = new Dictionary<int, Floor>();
-    public Elevator Elevator => Elevator.Instance;
+    public Elevator Elevator => Elevator.GetInstance();
 
     private Building()
     {

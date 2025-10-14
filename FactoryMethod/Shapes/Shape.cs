@@ -8,9 +8,10 @@ namespace FactoryMethod.Shapes
 {
     public abstract class Shape : IShape
     {
-        public abstract string name { get; }
+        public string name { get; set; }
 
-        public abstract int cellCount { get; }
+        public int cellCount { get; set; }
+
 
         public abstract IShape Clone();
 
@@ -19,5 +20,6 @@ namespace FactoryMethod.Shapes
             Console.WriteLine($"Shape - {name}, cells - {cellCount}");
         }
         object ICloneable.Clone() => Clone();
+
     }
 }

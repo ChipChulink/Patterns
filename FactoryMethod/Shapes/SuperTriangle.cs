@@ -8,13 +8,18 @@ namespace FactoryMethod.Shapes
 {
     public class SuperTriangle : Shape
     {
-        public override string name => "SuperTriangle";
-
-        public override int cellCount => 8;
+        public SuperTriangle() {
+            name = "SuperTriangle";
+            cellCount = 8;
+        }
 
         public override IShape Clone()
         {
-            return new SuperTriangle();
+            return new SuperTriangle()
+            {
+                name = this.name,
+                cellCount = this.cellCount,
+            };
         }
     }
 }
